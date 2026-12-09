@@ -1,4 +1,4 @@
-# TrimFlix One — ordinateur (Windows et Linux)
+# TrimFlix One — ordinateur (Windows, Mac et Linux)
 
 Vos chaînes, vos films et vos séries sur l'ordinateur, avec les rangées d'accueil et les fiches préparées par votre revendeur.
 
@@ -13,6 +13,8 @@ Dans « Assets », prenez le fichier qui correspond à votre ordinateur :
 | Ordinateur | Fichier |
 |---|---|
 | Windows 10 ou 11 (64 bits) | `TrimFlixOne-<version>-windows-x64.msi` |
+| Mac avec puce Apple (M1, M2, M3, M4…) | `TrimFlixOne-<version>-macos-arm64.dmg` |
+| Mac avec processeur Intel | `TrimFlixOne-<version>-macos-x86_64.dmg` |
 | Linux Ubuntu, Debian, Mint… | `TrimFlixOne-<version>-linux-x64.deb` |
 | Autre Linux | `TrimFlixOne-<version>-linux-x64.tar.gz` |
 
@@ -24,6 +26,19 @@ Dans « Assets », prenez le fichier qui correspond à votre ordinateur :
 2. Windows affiche « **Windows a protégé votre ordinateur** » (ou « éditeur inconnu ») : c'est normal, l'app n'a pas de certificat payant.
    Cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. Suivez l'installation, puis lancez **TrimFlix One** depuis le menu Démarrer.
+
+### Mac
+
+> Votre Mac a une puce Apple ou Intel ? Menu  > **À propos de ce Mac** : « Puce Apple M… » ou « Processeur Intel ».
+
+1. Ouvrez le fichier `.dmg` et faites glisser **TrimFlix One** dans **Applications**.
+2. Au premier lancement, macOS refuse d'ouvrir l'app (« développeur non identifié » ou « impossible de vérifier ») : c'est normal, l'app n'a pas de certificat Apple payant.
+   Ouvrez **Réglages Système > Confidentialité et sécurité**, descendez jusqu'au message sur TrimFlix One et cliquez sur **Ouvrir quand même**, puis confirmez.
+3. Si macOS dit que l'app est « **endommagée** », ouvrez le **Terminal** et tapez, puis relancez l'app :
+
+```
+xattr -cr "/Applications/TrimFlix One.app"
+```
 
 ### Linux (.deb)
 
